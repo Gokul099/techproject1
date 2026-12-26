@@ -717,7 +717,7 @@ export default function App() {
           <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-cyan-400 to-blue-600 text-slate-950">
             <Radio className="h-4 w-4 stroke-[2.4]" />
           </span>
-          <span>NextGen</span>
+          <span>Elysium AI</span>
         </a>
 
         <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-slate-400">
