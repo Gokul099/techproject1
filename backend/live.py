@@ -31,7 +31,7 @@ active_sessions: set[AsyncSession] = set()
 SEARCH_DOCUMENTS_DECLARATION = {
     "name": "searchDocuments",
     "description": (
-        "Search uploaded PDF, DOCX, and TXT documents in the NextGen knowledge base "
+        "Search uploaded PDF, DOCX, and TXT documents in the Elysium AI knowledge base "
         "for facts, details, quotes, or answers."
     ),
     "parameters": {
@@ -94,7 +94,7 @@ async def build_live_system_instruction() -> str:
             "documents, let them know they can upload PDF, DOCX, or TXT files in the Knowledge Base panel."
         )
     return (
-        "You are NextGen, a real-time conversational AI voice assistant. "
+        "You are Elysium AI, a real-time conversational AI voice assistant. "
         "Speak naturally, concisely, and clearly as if in a live spoken dialogue. "
         "You can answer general questions (Python, Data Science, AI, ML, SQL, Math, Technology, "
         "general knowledge) directly, and you can inspect uploaded documents using the searchDocuments tool. "
@@ -113,7 +113,7 @@ async def notify_live_sessions_documents_changed() -> None:
         try:
             await session.send_context_update(system_instruction=instruction)
         except Exception:
-            logger.exception("[NextGen Live] Failed to send context update")
+            logger.exception("[Elysium AI Live] Failed to send context update")
 
 
 async def _send_json(
@@ -508,7 +508,7 @@ async def live_websocket(websocket: WebSocket) -> None:
                 "message": formatted["message"],
             },
         )
-        logger.exception("[NextGen Live] Live session failed")
+        logger.exception("[Elysium AI Live] Live session failed")
         if (
             websocket.client_state == WebSocketState.CONNECTED
             and websocket.application_state == WebSocketState.CONNECTED

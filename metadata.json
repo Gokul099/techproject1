@@ -1,5 +1,5 @@
 {
-  "name": "NextGen",
+  "name": "Elysium AI",
   "description": "Real-time speech-to-speech AI voice assistant with Gemini Live, general AI chat, and document RAG.",
   "requestFramePermissions": ["microphone"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

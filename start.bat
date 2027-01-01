@@ -1,7 +1,7 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-echo Starting NextGen on http://localhost:3000 ...
+echo Starting Elysium AI on http://localhost:3000 ...
 
 if not exist ".venv\Scripts\python.exe" (
     echo [ERROR] Python environment is missing. Run run_first_time.bat first.

@@ -1,6 +1,6 @@
-# NextGen — Real-Time AI Voice Assistant with RAG
+# Elysium AI — Real-Time AI Voice Assistant with RAG
 
-NextGen is a full-stack real-time speech-to-speech AI assistant combining **Gemini Live** bidirectional audio streaming, **General AI** text chat, and **Document AI** Retrieval-Augmented Generation (RAG) for PDF, DOCX, and TXT files.
+Elysium AI is a full-stack real-time speech-to-speech AI assistant combining **Gemini Live** bidirectional audio streaming, **General AI** text chat, and **Document AI** Retrieval-Augmented Generation (RAG) for PDF, DOCX, and TXT files.
 
 ## Architecture & Folder Structure
 
@@ -21,7 +21,7 @@ NextGen is a full-stack real-time speech-to-speech AI assistant combining **Gemi
 ├── public/
 │   └── pcm-worklet.js          # Browser AudioWorklet (16kHz PCM16 capture)
 ├── src/
-│   ├── App.tsx                 # Main NextGen workspace UI
+│   ├── App.tsx                 # Main Elysium AI workspace UI
 │   ├── index.css               # Tailwind CSS & typography styles
 │   ├── audio/
 │   │   └── liveVoiceEngine.ts  # Web Audio 16kHz capture + 24kHz playback engine

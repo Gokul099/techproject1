@@ -662,7 +662,7 @@ export default function App() {
     const title = window.prompt('File title', kind === 'excel' ? 'Data report' : 'My document');
     if (!title) return;
     const content = kind.toLowerCase() === 'document' || kind.toLowerCase() === 'docx' || kind.toLowerCase() === 'word'
-      ? window.prompt('Document content', 'Generated with NextGen')
+      ? window.prompt('Document content', 'Generated with Elysium AI')
       : null;
     if (content === null && ['document', 'docx', 'word'].includes(kind.toLowerCase())) return;
 
@@ -1115,7 +1115,7 @@ export default function App() {
                     >
                       <div className="mb-1.5 flex items-center gap-2 text-xs text-slate-400">
                         <span className="font-medium text-slate-300">
-                          {isUser ? 'You' : 'NextGen'}
+                          {isUser ? 'You' : 'Elysium AI'}
                         </span>
                         <span aria-hidden="true">·</span>
                         <span>{modeLabel}</span>
@@ -1162,7 +1162,7 @@ export default function App() {
                 {isSendingText && (
                   <div className="flex flex-col items-start">
                     <div className="mb-1.5 flex items-center gap-2 text-xs text-slate-400">
-                      <span className="font-medium text-slate-300">NextGen</span>
+                      <span className="font-medium text-slate-300">Elysium AI</span>
                       <span aria-hidden="true">·</span>
                       <span>{chatMode === 'document' ? 'Searching documents' : 'Thinking'}</span>
                     </div>

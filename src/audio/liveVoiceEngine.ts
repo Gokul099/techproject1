@@ -322,7 +322,7 @@ export class LiveVoiceEngine {
       socket.onerror = () => {
         if (this.isStopping) return;
         this.setState('error');
-        this.callbacks.onError('WebSocket connection error with NextGen server.', 'WS_ERROR');
+        this.callbacks.onError('WebSocket connection error with Elysium AI server.', 'WS_ERROR');
       };
 
       socket.onclose = (event) => {

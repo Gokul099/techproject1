@@ -2,7 +2,7 @@
 setlocal
 cd /d "%~dp0"
 echo ============================================
-echo   NextGen - Python Backend Setup
+echo   Elysium AI - Python Backend Setup
 echo ============================================
 echo.
 
@@ -62,5 +62,5 @@ if not exist ".env" (
 )
 
 echo.
-echo Setup complete. Run start.bat to launch NextGen on http://localhost:3000
+echo Setup complete. Run start.bat to launch Elysium AI on http://localhost:3000
 pause

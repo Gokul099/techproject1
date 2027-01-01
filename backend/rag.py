@@ -61,7 +61,7 @@ async def _ensure_loaded() -> None:
                     _documents = parsed["documents"]
                     _chunks = parsed["chunks"]
         except (OSError, json.JSONDecodeError, AttributeError) as error:
-            logger.warning("[NextGen RAG] Failed to load persisted index, starting fresh: %s", error)
+            logger.warning("[Elysium AI RAG] Failed to load persisted index, starting fresh: %s", error)
             _documents = []
             _chunks = []
         finally:
@@ -355,7 +355,7 @@ async def answer_document_question(
                 contents=prompt,
                 config={
                     "system_instruction": (
-                        "You are NextGen Document AI. Answer the user question using ONLY the provided Retrieved "
+                        "You are Elysium AI Document AI. Answer the user question using ONLY the provided Retrieved "
                         "Document Excerpts. Do NOT invent, extrapolate, or rely on outside knowledge. If the "
                         'provided excerpts do not contain the answer, respond clearly: "The uploaded documents '
                         'do not contain information to answer that question." Cite the source document name(s) inline.'
@@ -378,7 +378,7 @@ async def answer_document_question(
                 {
                     "role": "system",
                     "content": (
-                        "You are NextGen Document AI. Answer using ONLY the provided Retrieved "
+                        "You are Elysium AI Document AI. Answer using ONLY the provided Retrieved "
                         "Document Excerpts. Do not invent or use outside knowledge."
                     ),
                 },

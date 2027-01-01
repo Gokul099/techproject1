@@ -28,8 +28,8 @@ from backend.rag import (
 )
 from backend.files import create_generated_file, find_generated_file, list_generated_files
 
-logger = logging.getLogger("nextgen")
-app = FastAPI(title="NextGen", docs_url=None, redoc_url=None)
+logger = logging.getLogger("elysiumai")
+app = FastAPI(title="Elysium AI", docs_url=None, redoc_url=None)
 
 
 def _error_response(error: BaseException) -> JSONResponse:
@@ -107,7 +107,7 @@ async def chat(request: Request) -> Response:
             yield '{"done":true}\n'
         except Exception as error:
             formatted = format_gemini_error(error)
-            logger.exception("[NextGen Chat] Text generation failed")
+            logger.exception("[Elysium AI Chat] Text generation failed")
             yield json.dumps(
                 {"error": formatted["message"], "code": formatted["code"]},
                 ensure_ascii=False,
